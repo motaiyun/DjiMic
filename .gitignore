@@ -1,0 +1,16 @@
+.DS_Store
+.build/
+.swiftpm/
+build/
+runtime/
+*.app/
+*.dmg
+*.pkg
+*.log
+*.wav
+*.bin
+Release/*.dmg
+Release/*.zip
+Release/*.sha256
+Release/*.json
+Release/*.log
